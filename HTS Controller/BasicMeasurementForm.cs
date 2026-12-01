@@ -93,7 +93,7 @@ namespace HTSController
         private void UpdateFileMenu()
         {
             msSelectMeasurement.DropDownItems.Clear();
-            foreach (var measType in new List<string>() { "Audiogram", "Bekesy", "Combined", "Digits", "LDL", "Tapping", "Questionnaire" })
+            foreach (var measType in new List<string>() { "Audiogram", "Bekesy", "Combined", "Digits", "LDL", "Tapping", "TappingCal", "Questionnaire" })
             {
                 var measItem = new ToolStripMenuItem();
                 measItem.Text = measType;
@@ -161,6 +161,10 @@ namespace HTSController
                         var tappingConfig = obj as TappingConfiguration;
                         tappingConfig.WireOwners();
                         _config = tappingConfig;
+                        break;
+
+                    case "TappingCal":
+                        _config = obj as TapCalibrationConfiguration;
                         break;
 
                     case "Questionnaire":
@@ -293,6 +297,11 @@ namespace HTSController
                 return "Combined Audio-LDL";
             }
 
+            if (measType == "TappingCal")
+            {
+                return "TapCalibration";
+            }
+
             return measType;
         }
 
@@ -387,6 +396,7 @@ namespace HTSController
         private void HandleRemoteMessage(object sender, TcpMessage message)
         {
             var payload = message.GetPayload<RemoteMessagePayload>();
+            if (payload == null || payload.Target == null) return;
             if (!payload.Target.Equals(_sceneName)) return;
 
             switch (message.Command)
@@ -529,6 +539,10 @@ namespace HTSController
 
                 case "Tapping":
                     config = new TappingConfiguration();
+                    break;
+
+                case "TappingCal":
+                    config = new TapCalibrationConfiguration();
                     break;
 
                 case "Questionnaire":
