@@ -56,8 +56,8 @@
     <Prefer32Bit>true</Prefer32Bit>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="C462.HTS, Version=1.14.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <HintPath>..\packages\C462.HTS.1.14.0\lib\net48\C462.HTS.dll</HintPath>
+    <Reference Include="C462.HTS, Version=1.14.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\C462.HTS.1.14.1\lib\net48\C462.HTS.dll</HintPath>
     </Reference>
     <Reference Include="C462.Shared, Version=1.30.3.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\C462.Shared.1.30.3\lib\net48\C462.Shared.dll</HintPath>
