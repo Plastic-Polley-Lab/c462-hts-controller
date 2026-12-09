@@ -1,5 +1,11 @@
 ## Changelog
 
+### v2.4 (2026-12-09)
+#### Changed
+- unified tapping engine
+
+---
+
 ### v2.3.1 (2026-10-15)
 #### Fixed
 - receive updated metrics when changed on the HTS side to avoid overwrites
