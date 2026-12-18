@@ -24,7 +24,7 @@ using C462.Shared.Protocol.DTOs;
 using Newtonsoft.Json;
 
 using Serilog;
-using Tapping;
+using C462.HTS.Basic.Tapping;
 
 namespace HTSController
 {

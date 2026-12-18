@@ -1,5 +1,11 @@
 ## Changelog
 
+### unreleased
+#### Fixed
+- exposed warble (FM) rate in combined audio/ldl
+
+---
+
 ### v2.4 (2026-12-09)
 #### Changed
 - unified tapping engine
