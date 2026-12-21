@@ -1,5 +1,11 @@
 ## Changelog
 
+### v2.4.2 (2026-12-21)
+#### Fixed
+- correctly handle FM mod rate of zero
+
+---
+
 ### v2.4.1 (2026-12-21)
 #### Fixed
 - exposed warble (FM) rate in combined audio/ldl
