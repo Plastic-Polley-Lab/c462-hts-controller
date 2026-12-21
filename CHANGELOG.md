@@ -1,6 +1,6 @@
 ## Changelog
 
-### unreleased
+### v2.4.1 (2026-12-21)
 #### Fixed
 - exposed warble (FM) rate in combined audio/ldl
 
